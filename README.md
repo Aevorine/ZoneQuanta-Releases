@@ -1,46 +1,50 @@
 # ZoneQuanta
 
-<img src="docs/icon.png" alt="ZoneQuanta" width="96" align="right">
+<img src="docs/icon.png" alt="ZoneQuanta desktop widget" width="96" align="right">
 
 **中文** · [English](#english)
 
-Windows桌面世界时钟（多时区时钟小组件）+ 任务栏网速 / CPU / 内存监控 + 按应用的流量统计 + 快捷启动面板（拼音搜索应用与文件）+ 浏览器新标签页（书签双向同步）。一个约6.4MB的原生exe，不依赖.NET等任何运行时，常驻内存约7–16MB。
+**ZoneQuanta** is a native Windows desktop utility: a world clock and time-zone widget, taskbar network-speed / CPU / RAM monitor, per-app bandwidth monitor, quick launcher with pinyin search, power scheduler, and a Chrome / Edge new-tab page with two-way bookmark sync.
 
-**[下载最新版](https://github.com/Aevorine/ZoneQuanta-Releases/releases/latest)** · 觉得好用的话，点右上角的 ⭐ Star 支持一下。
+It is one native **C++17 / Win32** executable, about **6.4 MB**, with no .NET or other runtime dependency. It runs on **Windows 10 and Windows 11 x64**.
 
-## 功能
+**[Download the latest release](https://github.com/Aevorine/ZoneQuanta-Releases/releases/latest)** · If ZoneQuanta helps you, a ⭐ Star is appreciated.
 
-| | |
-|---|---|
-| 世界时钟 | 本地 + 任意城市（内置36个热门城市，可搜索系统全部时区），夏令时自动切换，24小时日轴按经纬度显示日出日落 |
-| 任务栏监控条 | 上传 / 下载速度、今日流量、CPU、内存，悬停看详情与实时曲线 |
-| 应用流量统计 | 按应用统计上传 / 下载，今天、本周、账期、一年等范围；流量套餐：每月、每 N 天、月包 / 季包 / 半年包 / 年包，到期提醒与每日可用量 |
-| 快捷面板 | 类似「开始」菜单的已固定：自动分组、整齐排列、卡片按「几行×几列」显示；图标像文件一样多选、剪切、粘贴；搜索应用、文件（自带全盘索引）、设置、网页、算式，支持拼音与错字 |
-| 电源 | 锁定 / 睡眠 / 休眠 / 重启 / 关机，定时计划与倒计时，电量触发，关机前自动保存文档 |
-| 浏览器新标签页 | Chrome / Edge扩展：浏览器书签、快捷面板、新标签页三处双向同步（删、改、移、增都写回书签），多层文件夹可折叠，四十个搜索引擎，图片 / 视频背景，可接自建同步服务，手机平板同一份数据 |
-| 外观 | 四套低饱和护眼主题，动画可关；原生C++程序，常驻内存约7–16MB，空闲CPU通常在1%以内 |
-| 在线更新 | 多线路并发下载，ECDSA签名与SHA-256双重校验 |
+## Why ZoneQuanta
 
-## 安装
+- **World clock and time-zone widget** — local time, Los Angeles time, and other cities; automatic daylight-saving-time handling.
+- **Taskbar system monitor** — upload / download speed, daily traffic, CPU and memory with detail views and charts.
+- **Per-app bandwidth monitor** — upload / download statistics, usage periods and traffic-plan reminders.
+- **Quick launcher** — grouped apps, files, folders, settings and web shortcuts; file-style multi-select, cut, paste and undo; pinyin, typo-tolerant and full-disk search.
+- **Power scheduler** — sleep, hibernate, restart and shutdown schedules, countdowns, battery rules and save-before-shutdown behavior.
+- **Chrome / Edge new-tab extension** — browser bookmarks, the quick launcher and the new-tab page stay synchronized across add-ons, including nested folders and private groups.
+- **Themes and performance** — four low-saturation themes, optional animation, native rendering and low idle resource usage.
+- **Signed self-update** — multi-route download with ECDSA signature and SHA-256 verification.
 
-在[Releases](https://github.com/Aevorine/ZoneQuanta-Releases/releases/latest)下载`ZoneQuanta.exe`，双击运行，首次运行选择安装位置。系统要求：Windows 10 / 11（x64）。卸载：「设置 → 应用 → 已安装的应用」里的ZoneQuanta。
+## Install
 
-程序没有购买代码签名证书，SmartScreen可能提示「未知发布者」，点「更多信息 → 仍要运行」。每个版本的SHA-256写在该版本的`update.json`里，程序的「更新」页也会显示。
+1. Open the **[latest release](https://github.com/Aevorine/ZoneQuanta-Releases/releases/latest)**.
+2. Download `ZoneQuanta.exe` and run it.
+3. Choose an installation location on first launch.
 
-## 反馈
+System requirement: Windows 10 / 11, x64. Uninstall from **Settings → Apps → Installed apps → ZoneQuanta**.
 
-问题与建议请提到本仓库的[Issues](https://github.com/Aevorine/ZoneQuanta-Releases/issues)。
+The executable is not Authenticode-signed, so Windows SmartScreen may show an “unknown publisher” warning. Each release publishes `update.json` with the SHA-256 value; the application also shows the verification result on its update page.
 
----
+## Releases and verification
 
-<a name="english"></a>
+The release repository contains the downloadable Windows executable and update metadata, not the application source code. The updater verifies the signed metadata and the downloaded file before replacement.
+
+- [Latest release](https://github.com/Aevorine/ZoneQuanta-Releases/releases/latest)
+- [All releases](https://github.com/Aevorine/ZoneQuanta-Releases/releases)
+- [Issues and suggestions](https://github.com/Aevorine/ZoneQuanta-Releases/issues)
 
 ## English
 
-A lightweight Windows desktop world clock and time zone widget with a taskbar monitor (network speed, CPU, memory), per-app traffic statistics with data plans (monthly, every N days, 30 / 90 / 180 / 360-day packs), a quick launcher with tidy groups and file-style select / cut / paste plus search (apps, files, settings, web), power actions with schedules, and a new-tab page for Chrome / Edge that keeps your browser bookmarks, the launcher and the page in two-way sync. One native C++ exe of about 6.4 MB: no .NET or other runtime, about 7–16 MB of memory.
+ZoneQuanta is a native C++17 / Win32 Windows desktop widget and productivity utility. It combines a world clock and time-zone widget, taskbar network-speed / CPU / memory monitor, per-application bandwidth statistics, a pinyin-friendly quick launcher, power scheduling, and a Chrome / Edge new-tab extension with two-way browser-bookmark synchronization.
 
-**[Download the latest release](https://github.com/Aevorine/ZoneQuanta-Releases/releases/latest)** (Windows 10 / 11, x64). If you find it useful, a ⭐ is appreciated.
+It is a single executable of about 6.4 MB with no .NET or other runtime dependency. It supports Windows 10 / 11 x64. The launcher, taskbar monitor, file and app search, bookmark sync, nested bookmark folders, and private bookmark groups are designed to work together rather than as separate import/export tools.
 
-Updates are downloaded over several routes at once and verified twice (ECDSA signature and SHA-256). The program is not Authenticode-signed, so SmartScreen may show "unknown publisher".
+**[Download the latest release](https://github.com/Aevorine/ZoneQuanta-Releases/releases/latest)** · [Browse all releases](https://github.com/Aevorine/ZoneQuanta-Releases/releases) · [Open an issue](https://github.com/Aevorine/ZoneQuanta-Releases/issues)
 
-This repository carries the releases and this page; issues are welcome here.
+Updates are downloaded over multiple routes and verified with both ECDSA signatures and SHA-256. SmartScreen may show “unknown publisher” because the executable is not Authenticode-signed.
