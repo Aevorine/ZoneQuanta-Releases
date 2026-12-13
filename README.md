@@ -2,13 +2,27 @@
 
 <img src="docs/icon.png" alt="ZoneQuanta desktop widget" width="96" align="right">
 
-**中文** · [English](#english)
+[中文](#中文) · [English](#english)
 
 **ZoneQuanta** is a native Windows desktop utility: a world clock and time-zone widget, taskbar network-speed / CPU / RAM monitor, per-app bandwidth monitor, quick launcher with pinyin search, power scheduler, and a Chrome / Edge new-tab page with two-way bookmark sync.
 
 It is one native **C++17 / Win32** executable, about **6.4 MB**, with no .NET or other runtime dependency. It runs on **Windows 10 and Windows 11 x64**.
 
 **[Download the latest release](https://github.com/Aevorine/ZoneQuanta-Releases/releases/latest)** · If ZoneQuanta helps you, a ⭐ Star is appreciated.
+
+## 中文
+
+ZoneQuanta是一个运行于Windows10/11的原生C++17/Win32桌面工具：世界时钟与时区小组件、任务栏网速/CPU/内存监控、按应用流量统计、支持拼音搜索的快捷启动面板、电源计划，以及支持Chrome/Edge的浏览器新标签页和书签双向同步。
+
+- **世界时钟**：本地时间、洛杉矶时间和其他城市，自动处理夏令时。
+- **任务栏监控**：上传/下载速度、今日流量、CPU和内存，支持详情与曲线。
+- **快捷面板**：应用、文件、文件夹、设置和网页；支持拼音、错字容错、全盘搜索，以及像资源管理器一样的多选、剪切、粘贴和撤销。
+- **浏览器新标签页**：Chrome/Edge扩展让浏览器书签、快捷面板和新标签页保持双向同步，支持多层文件夹和私密分组。
+- **在线更新**：多线路下载，使用ECDSA签名和SHA-256校验。
+
+### 安装
+
+打开[最新Release](https://github.com/Aevorine/ZoneQuanta-Releases/releases/latest)，下载`ZoneQuanta.exe`并运行；系统要求为Windows 10/11 x64。程序没有Authenticode代码签名，Windows SmartScreen可能显示「未知发布者」提示。每个版本的`update.json`提供SHA-256值，程序更新页也会显示校验结果。
 
 ## Why ZoneQuanta
 
