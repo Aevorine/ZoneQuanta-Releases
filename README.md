@@ -2,7 +2,7 @@
 
 <img src="docs/icon.png" alt="ZoneQuanta desktop widget" width="96" align="right">
 
-[中文](#中文) · [English](#english)
+[中文](#中文) · [English](#english) · [MITNC-1.0](LICENSE)
 
 **ZoneQuanta** is a native Windows desktop utility: a world clock and time-zone widget, taskbar network-speed / CPU / RAM monitor, per-app bandwidth monitor, quick launcher with pinyin search, power scheduler, and a Chrome / Edge new-tab page with two-way bookmark sync.
 
@@ -62,3 +62,9 @@ It is a single executable of about 6.4 MB with no .NET or other runtime dependen
 **[Download the latest release](https://github.com/Aevorine/ZoneQuanta-Releases/releases/latest)** · [Browse all releases](https://github.com/Aevorine/ZoneQuanta-Releases/releases) · [Open an issue](https://github.com/Aevorine/ZoneQuanta-Releases/issues)
 
 Updates are downloaded over multiple routes and verified with both ECDSA signatures and SHA-256. SmartScreen may show “unknown publisher” because the executable is not Authenticode-signed.
+
+## 许可 / License
+
+本仓库中由 Aevorine 持有版权的内容及后续发布的 ZoneQuanta 软件采用 [MIT + NO CLAUDE License（MITNC-1.0）](LICENSE)。第 2 条排除 Anthropic 等规定主体，独立开发者可按第 2(c) 条为自己的用途选择工具。v1.26.132 及更早版本的既有授权保持不变，第三方组件和数据沿用原许可。
+
+Aevorine's own material in this repository and future ZoneQuanta releases use the [MIT + NO CLAUDE License](LICENSE) (`LicenseRef-MITNC-1.0`). Section 2 excludes Anthropic and other specified parties. Independent users may choose their tools under Section 2(c). Previous grants for v1.26.132 and earlier remain unchanged. Third-party components and data retain their own licenses.
